@@ -69,12 +69,12 @@
 </url>
 <url>
   <loc>https://psinetlab.dpdns.org/proyectos-sociales/eventos/eventos-pasados/</loc>
-  <lastmod>2026-04-06T23:41:51+00:00</lastmod>
+  <lastmod>2026-12-11T02:36:41+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://psinetlab.dpdns.org/proyectos-sociales/eventos/eventos-proximos/</loc>
-  <lastmod>2026-04-06T23:41:51+00:00</lastmod>
+  <lastmod>2026-12-11T02:36:41+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
@@ -175,6 +175,11 @@
 <url>
   <loc>https://psinetlab.dpdns.org/proyectos-sociales/eventos/eventos-pasados/taller-contencion-ayacucho/</loc>
   <lastmod>2026-04-06T23:41:51+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://psinetlab.dpdns.org/proyectos-sociales/eventos/eventos-pasados/ciam-sonrisas/</loc>
+  <lastmod>2026-12-11T02:36:41+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 

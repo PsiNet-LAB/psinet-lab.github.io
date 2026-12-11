@@ -531,6 +531,9 @@
       transition:all .3s;text-decoration:none;
     }
     .fe-cta:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(240,180,41,.5);}
+    @media(max-width:960px){
+      .featured-event{width:auto;align-self:stretch;margin-left:1.25rem;margin-right:1.25rem;}
+    }
     @media(max-width:640px){
       .fe-body{grid-template-columns:1fr;}
       .fe-flyer{min-height:200px;}
@@ -858,63 +861,59 @@
     <h1 class="hero-headline">¡Nuestro próximo evento ya tiene fecha!</h1>
 
     <p class="hero-sub">
-      El sábado 10 de octubre de 2026, CIAM Sonrisas llega al CIAM de Jesús María para celebrar el bienestar, la alegría y la dignidad de nuestros adultos mayores.
+      El sábado 2 de enero de 2027 a las 11:00 AM, «Un cuento, mil sonrisas» llega a Cayetano Heredia: una jornada de clowning médico para empezar el año sumando sonrisas.
     </p>
 
-    <!-- Countdown Aesthetic Blocks -->
+    <!-- Aesthetic Blocks -->
     <div class="countdown-aesthetic">
+      <div class="count-block">
+        <span class="count-icon">📖</span>
+        <span class="count-label">Cuentos</span>
+      </div>
       <div class="count-block">
         <span class="count-icon">🎪</span>
         <span class="count-label">Clowning</span>
       </div>
       <div class="count-block">
-        <span class="count-icon">🧠</span>
-        <span class="count-label">Cognición</span>
-      </div>
-      <div class="count-block">
-        <span class="count-icon">❤️</span>
-        <span class="count-label">Bienestar</span>
-      </div>
-      <div class="count-block">
         <span class="count-icon">😄</span>
         <span class="count-label">Sonrisas</span>
+      </div>
+      <div class="count-block">
+        <span class="count-icon">📅</span>
+        <span class="count-label">2 de enero</span>
       </div>
     </div>
   </section>
 
-  <!-- Featured Event: CIAM Sonrisas -->
-  <a href="ciam-sonrisas/" class="featured-event" aria-label="Ver detalles de CIAM Sonrisas">
+  <!-- Featured Event: Un cuento, mil sonrisas -->
+  <div class="featured-event">
     <div class="fe-banner">
       <div class="fe-banner-left">
         <span class="fe-dot"></span>
-        <span class="fe-label">✦ Próximo evento destacado</span>
+        <span class="fe-label">✦ Próximo evento</span>
       </div>
-      <span class="fe-date-badge">📅 Sáb 10 Oct · 10:00 – 11:30 AM</span>
+      <span class="fe-date-badge">📅 Sáb 2 Ene 2027 · 11:00 AM</span>
     </div>
     <div class="fe-body">
       <div class="fe-flyer">
-        <img src="../../../assets/images/eventos/CIAM%20sonrisas/flayer_fn.png" alt="Flyer CIAM Sonrisas" loading="lazy"
-             onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'fe-flyer-fallback\'>🎪</div>'" />
+        <div class="fe-flyer-fallback">🎪</div>
       </div>
       <div class="fe-content">
-        <h2 class="fe-title">CIAM Sonrisas</h2>
-        <p class="fe-subtitle">Talleres de bienestar integral para adultos mayores del CIAM de Jesús María</p>
+        <h2 class="fe-title">Un cuento, mil sonrisas</h2>
+        <p class="fe-subtitle">Evento de clowning médico</p>
         <div class="fe-details">
-          <div class="fe-detail-item"><span>📅</span><span>Sábado 10 de octubre de 2026 · 10:00 – 11:30 AM</span></div>
-          <div class="fe-detail-item"><span>📍</span><span>CIAM del distrito de Jesús María, Lima – Perú</span></div>
-          <div class="fe-detail-item"><span>🗓️</span><span>6 sesiones (julio a diciembre) · 90 min por sesión</span></div>
-          <div class="fe-detail-item"><span>🎓</span><span>Psicólogos, enfermeros y clowns especializados</span></div>
+          <div class="fe-detail-item"><span>📅</span><span>Sábado 2 de enero de 2027 · 11:00 AM</span></div>
+          <div class="fe-detail-item"><span>📍</span><span>Cayetano Heredia, Lima – Perú</span></div>
         </div>
         <div class="fe-tags">
-          <span class="fe-tag gold">ODS 3: Salud y Bienestar</span>
+          <span class="fe-tag gold">Cuentos</span>
           <span class="fe-tag">Clowning médico</span>
-          <span class="fe-tag">Adultos mayores</span>
-          <span class="fe-tag">Enfoque preventivo</span>
+          <span class="fe-tag">Sonrisas</span>
         </div>
-        <span class="fe-cta">Ver todos los detalles →</span>
+        <a class="fe-cta" href="../../../contacto/">Más información →</a>
       </div>
     </div>
-  </a>
+  </div>
 
   <!-- Glow Ring -->
   <div class="glow-ring-wrap reveal">
@@ -925,31 +924,31 @@
 
   <!-- Message Card -->
   <div class="message-card reveal" style="transition-delay:.15s;">
-    <h3>Ciencia al servicio de quienes más importan</h3>
+    <h3>Una historia que sigue creciendo</h3>
     <p>
-      CIAM Sonrisas nace de nuestra misión de fomentar una cultura de paz a través de la ciencia, la educación y la acción social. ¡Síguenos para no perderte ningún detalle!
+      Después de CIAM Sonrisas, seguimos llevando la ciencia psicológica a los espacios donde más se necesita. Si quieres saber más sobre «Un cuento, mil sonrisas», escríbenos.
     </p>
   </div>
 
   <!-- Marquee -->
   <div class="marquee-wrap reveal" style="transition-delay:.25s;">
     <div class="marquee-track">
-      <span class="marquee-item">CIAM Sonrisas <span>✦</span></span>
-      <span class="marquee-item">12 de Septiembre <span>✦</span></span>
-      <span class="marquee-item">Jesús María <span>✦</span></span>
+      <span class="marquee-item">Un cuento, mil sonrisas <span>✦</span></span>
       <span class="marquee-item">Clowning Médico <span>✦</span></span>
-      <span class="marquee-item">Bienestar <span>✦</span></span>
-      <span class="marquee-item">Adultos Mayores <span>✦</span></span>
-      <span class="marquee-item">ODS 3 <span>✦</span></span>
+      <span class="marquee-item">Cayetano Heredia <span>✦</span></span>
+      <span class="marquee-item">2 de enero <span>✦</span></span>
+      <span class="marquee-item">11 AM <span>✦</span></span>
+      <span class="marquee-item">Cuentos <span>✦</span></span>
+      <span class="marquee-item">Sonrisas <span>✦</span></span>
       <span class="marquee-item">PsiNet LAB <span>✦</span></span>
       <!-- Duplicated for seamless loop -->
-      <span class="marquee-item">CIAM Sonrisas <span>✦</span></span>
-      <span class="marquee-item">12 de Septiembre <span>✦</span></span>
-      <span class="marquee-item">Jesús María <span>✦</span></span>
+      <span class="marquee-item">Un cuento, mil sonrisas <span>✦</span></span>
       <span class="marquee-item">Clowning Médico <span>✦</span></span>
-      <span class="marquee-item">Bienestar <span>✦</span></span>
-      <span class="marquee-item">Adultos Mayores <span>✦</span></span>
-      <span class="marquee-item">ODS 3 <span>✦</span></span>
+      <span class="marquee-item">Cayetano Heredia <span>✦</span></span>
+      <span class="marquee-item">2 de enero <span>✦</span></span>
+      <span class="marquee-item">11 AM <span>✦</span></span>
+      <span class="marquee-item">Cuentos <span>✦</span></span>
+      <span class="marquee-item">Sonrisas <span>✦</span></span>
       <span class="marquee-item">PsiNet LAB <span>✦</span></span>
     </div>
   </div>
@@ -960,33 +959,33 @@
       <div class="info-tile reveal">
         <span class="tile-icon">🎪</span>
         <h4>Clowning Médico</h4>
-        <p>Improvisación, humor empático y baile como herramientas de estimulación cognitiva y vínculo afectivo.</p>
+        <p>Improvisación, humor empático y cuentos como herramientas de vínculo y bienestar para la comunidad.</p>
       </div>
       <div class="info-tile reveal" style="transition-delay:.12s;">
-        <span class="tile-icon">🔬</span>
-        <h4>Basado en Evidencia</h4>
-        <p>Todos los abordajes están respaldados por investigaciones científicas comprobables y estandarizadas a nivel mundial.</p>
+        <span class="tile-icon">📅</span>
+        <h4>Fecha y Lugar</h4>
+        <p>Sábado 2 de enero de 2027, 11:00 AM · Cayetano Heredia, Lima – Perú.</p>
       </div>
       <div class="info-tile reveal" style="transition-delay:.24s;">
-        <span class="tile-icon">❤️</span>
-        <h4>Cultura de Paz</h4>
-        <p>Cada sesión cultiva el florecimiento humano y la convivencia armónica entre los adultos mayores y su entorno.</p>
+        <span class="tile-icon">✉️</span>
+        <h4>Participa</h4>
+        <p>Escríbenos para conocer más detalles del evento y sumarte a esta iniciativa.</p>
       </div>
     </div>
   </section>
 
   <!-- CTA -->
   <section class="cta-section reveal" style="transition-delay:.1s;">
-    <p class="cta-label">Sé parte de la historia</p>
+    <p class="cta-label">Sé parte del próximo encuentro</p>
     <div class="cta-btns">
-      <a href="ciam-sonrisas/" class="btn btn-primary">
-        🌟 Ver CIAM Sonrisas
-      </a>
-      <a href="../../../contacto/" class="btn btn-outline">
-        ✉️ Contáctanos
+      <a href="../../../contacto/" class="btn btn-primary">
+        ✉️ Más información
       </a>
       <a href="../../../proyectos-sociales/eventos/eventos-pasados/" class="btn btn-outline">
         📂 Eventos Pasados
+      </a>
+      <a href="../../../blog/" class="btn btn-outline">
+        📰 Visitar el Blog
       </a>
     </div>
   </section>
